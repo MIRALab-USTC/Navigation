@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use Navigation, please cite the associated paper."
+title: "Following the Navigation: Enhancing Small Language Models Contextual Reasoning with LLM Guidance"
+type: software
+authors:
+  - family-names: Ni
+    given-names: Xiaoqi
+  - family-names: Wang
+    given-names: Jie
+  - family-names: Yang
+    given-names: Lin
+  - family-names: Lu
+    given-names: Yiyang
+  - family-names: Chen
+    given-names: Hanzhu
+  - family-names: Liu
+    given-names: Rui
+  - family-names: Hao
+    given-names: Jianye
+preferred-citation:
+  type: conference-paper
+  title: "Following the Navigation: Enhancing Small Language Models Contextual Reasoning with LLM Guidance"
+  authors:
+    - family-names: Ni
+      given-names: Xiaoqi
+    - family-names: Wang
+      given-names: Jie
+    - family-names: Yang
+      given-names: Lin
+    - family-names: Lu
+      given-names: Yiyang
+    - family-names: Chen
+      given-names: Hanzhu
+    - family-names: Liu
+      given-names: Rui
+    - family-names: Hao
+      given-names: Jianye
+  collection-title: "The Fourteenth International Conference on Learning Representations"
+  year: 2026
+  url: "https://openreview.net/forum?id=R8A12kykPG"

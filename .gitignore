@@ -1,0 +1,25 @@
+# Credentials
+.env
+
+# Local model weights
+models/slm/*
+models/embedding/*
+!models/slm/.gitkeep
+!models/embedding/.gitkeep
+
+# Generated experiments
+results/
+logs/
+navigation_db/
+
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+.idea/
+.vscode/
+*.tmp
+*.bak
+*.log
